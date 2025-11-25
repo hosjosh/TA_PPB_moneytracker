@@ -1,0 +1,32 @@
+name: frontend
+description: "Money Tracker Sederhana"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # Supabase client untuk backend
+  supabase_flutter: ^2.3.4
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Format angka/tanggal
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
